@@ -34,11 +34,6 @@ android {
         targetSdk = libs.versions.android.targetSdk.get().toInt()
         versionCode = 1
         versionName = "1.0"
-        externalNativeBuild {
-            cmake {
-                cppFlags += ""
-            }
-        }
         ndk {
             abiFilters += listOf("arm64-v8a", "x86_64")
         }
