@@ -55,6 +55,8 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
+    // Note, we can't put externalNativeBuild in the shared module:
+    // https://issuetracker.google.com/u/0/issues/439746703
     externalNativeBuild {
         cmake {
             path = file("src/main/cpp/CMakeLists.txt")
