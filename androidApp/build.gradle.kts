@@ -59,7 +59,7 @@ android {
     // https://issuetracker.google.com/u/0/issues/439746703
     externalNativeBuild {
         cmake {
-            path = file("src/main/cpp/CMakeLists.txt")
+            path = rootDir.resolve("shared/src/androidMain/cpp/CMakeLists.txt")
             version = "3.22.1"
         }
     }
